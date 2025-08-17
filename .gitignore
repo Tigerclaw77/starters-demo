@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.out/
+.vercel/
+.env*
+dist/
+.vscode/
+pnpm-lock.yaml
+.DS_Store

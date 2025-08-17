@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* optional theme vars (used by your layout) */
+:root{
+  --brand:#2563eb;
+  --text:#111827;
+  --bg:#ffffff;
+}
+body{ color:var(--text); background:var(--bg); margin:0; }

@@ -1,0 +1,10 @@
+{
+  "name": "@starter/ui",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "src/index.js",
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  }
+}
